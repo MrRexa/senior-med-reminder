@@ -1,2 +1,2 @@
-# telegram-video-bot
+# Rx
 Telegram Video Downloader Bot
